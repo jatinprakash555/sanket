@@ -2,7 +2,7 @@
   "metadata": {
     "system": "SANKET Autonomous Git File Database Manager",
     "version": "1.0.0",
-    "last_updated": "2027-01-01T03:54:02.318Z",
+    "last_updated": "2027-01-01T12:06:18.097Z",
     "total_districts": 29,
     "total_reports": 200,
     "total_alerts": 0,
@@ -884,7 +884,7 @@
       "population": 2251673,
       "calculated_score": 82,
       "risk_level": "CRITICAL",
-      "temperature_3day_avg": 24.1,
+      "temperature_3day_avg": 24.4,
       "rainfall_mm": 0,
       "humidity_pct": 69,
       "frontline_fever_cases": 11,
@@ -914,7 +914,7 @@
           "category": "Administration"
         }
       ],
-      "last_evaluated": "2027-01-01T03:54:02.318Z",
+      "last_evaluated": "2027-01-01T12:06:18.097Z",
       "active_model": "ensemble",
       "model_breakdown": {
         "ensemble_score": 54.7,
@@ -1432,6 +1432,19 @@
     }
   },
   "reports": [
+    {
+      "id": "rep-git-4783",
+      "district_id": "khordha",
+      "village": "Bhubaneswar Capital Smart Grid",
+      "worker_name": "GitHub Autonomous Satellite Telemetry Agent",
+      "symptom": "Thermal Heat Pulse Ingestion (Open-Meteo)",
+      "cases": 4,
+      "severity": "Moderate",
+      "notes": "Autonomous 30-min weather pulse: 24.4°C, 69% RH, 0mm rain.",
+      "source": "real",
+      "timestamp": "2027-01-01T12:06:18.097Z",
+      "synced": 1
+    },
     {
       "id": "rep-git-8186",
       "district_id": "khordha",
@@ -4017,19 +4030,6 @@
       "notes": "Autonomous 30-min weather pulse: 24.2°C, 100% RH, 0mm rain.",
       "source": "real",
       "timestamp": "2026-10-31T22:43:29.851Z",
-      "synced": 1
-    },
-    {
-      "id": "rep-git-7855",
-      "district_id": "khordha",
-      "village": "Bhubaneswar Capital Smart Grid",
-      "worker_name": "GitHub Autonomous Satellite Telemetry Agent",
-      "symptom": "Thermal Heat Pulse Ingestion (Open-Meteo)",
-      "cases": 4,
-      "severity": "Moderate",
-      "notes": "Autonomous 30-min weather pulse: 25.1°C, 97% RH, 0mm rain.",
-      "source": "real",
-      "timestamp": "2026-10-31T19:27:42.500Z",
       "synced": 1
     }
   ],
