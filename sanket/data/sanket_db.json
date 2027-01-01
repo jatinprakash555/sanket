@@ -2,7 +2,7 @@
   "metadata": {
     "system": "SANKET Autonomous Git File Database Manager",
     "version": "1.0.0",
-    "last_updated": "2027-01-01T12:06:18.097Z",
+    "last_updated": "2027-01-01T20:14:15.191Z",
     "total_districts": 29,
     "total_reports": 200,
     "total_alerts": 0,
@@ -884,9 +884,9 @@
       "population": 2251673,
       "calculated_score": 82,
       "risk_level": "CRITICAL",
-      "temperature_3day_avg": 24.4,
+      "temperature_3day_avg": 19.5,
       "rainfall_mm": 0,
-      "humidity_pct": 69,
+      "humidity_pct": 100,
       "frontline_fever_cases": 11,
       "total_frontline_cases": 11,
       "shap_reasons": [
@@ -914,7 +914,7 @@
           "category": "Administration"
         }
       ],
-      "last_evaluated": "2027-01-01T12:06:18.097Z",
+      "last_evaluated": "2027-01-01T20:14:15.191Z",
       "active_model": "ensemble",
       "model_breakdown": {
         "ensemble_score": 54.7,
@@ -1432,6 +1432,19 @@
     }
   },
   "reports": [
+    {
+      "id": "rep-git-1522",
+      "district_id": "khordha",
+      "village": "Bhubaneswar Capital Smart Grid",
+      "worker_name": "GitHub Autonomous Satellite Telemetry Agent",
+      "symptom": "Thermal Heat Pulse Ingestion (Open-Meteo)",
+      "cases": 5,
+      "severity": "Moderate",
+      "notes": "Autonomous 30-min weather pulse: 19.5°C, 100% RH, 0mm rain.",
+      "source": "real",
+      "timestamp": "2027-01-01T20:14:15.191Z",
+      "synced": 1
+    },
     {
       "id": "rep-git-4783",
       "district_id": "khordha",
@@ -4017,19 +4030,6 @@
       "notes": "Autonomous 30-min weather pulse: 25.4°C, 96% RH, 0mm rain.",
       "source": "real",
       "timestamp": "2026-11-01T01:48:34.928Z",
-      "synced": 1
-    },
-    {
-      "id": "rep-git-7521",
-      "district_id": "khordha",
-      "village": "Bhubaneswar Capital Smart Grid",
-      "worker_name": "GitHub Autonomous Satellite Telemetry Agent",
-      "symptom": "Thermal Heat Pulse Ingestion (Open-Meteo)",
-      "cases": 4,
-      "severity": "Moderate",
-      "notes": "Autonomous 30-min weather pulse: 24.2°C, 100% RH, 0mm rain.",
-      "source": "real",
-      "timestamp": "2026-10-31T22:43:29.851Z",
       "synced": 1
     }
   ],
